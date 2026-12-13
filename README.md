@@ -1,37 +1,71 @@
-# Customer Segmentation Using K-Means Clustering
+# Customer Segmentation Project
 
-**Internship Project 2 | Data Analytics / Machine Learning**
+## Project Overview
+This project focuses on segmenting customers based on their demographic information and purchasing behavior using Python and K-Means clustering.
 
-## Project objective
-Segment customers into groups with similar characteristics using K-Means clustering. The demonstration uses annual income, spending score, and purchase frequency, then summarizes each segment to support targeted marketing ideas.
+## Objectives
+- Segment customers into groups based on their characteristics.
+- Analyze customer spending and purchasing patterns.
+- Identify customer groups with similar behaviors.
+- Visualize customer segments and their characteristics.
 
-## Important dataset note
-The included dataset is **synthetic (simulated)** and was generated for this project so the workflow is reproducible without sharing private customer information. It is not a real company's customer data. If your internship requires an external/public dataset, replace `data/customer_data.csv` with an approved dataset and update the report to identify its source.
+## Tools and Technologies
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- K-Means Clustering
 
-## Repository structure
-- `data/customer_data.csv` — input dataset (600 simulated customer records)
-- `data/customer_segments_output.csv` — generated dataset with cluster assignments
-- `data/segment_summary.csv` — cluster-level summary
-- `notebook/Customer_Segmentation.ipynb` — complete analysis notebook
-- `visualizations/` — generated project charts
-- `Project_Report.pdf` — written report
+## Dataset
+The project uses a simulated dataset containing 600 customer records.
 
-## Tools
-Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook / Google Colab.
+The dataset includes:
+- Customer ID
+- Age
+- Gender
+- Annual Income
+- Spending Score
+- Purchase Frequency
+- Average Order Value
+- Days Since Last Purchase
 
-## How to run
-1. Download or clone this repository.
-2. Open `notebook/Customer_Segmentation.ipynb` in Jupyter or upload it to Google Colab.
-3. If using Colab, upload the `data` folder or adjust the CSV path in the first data-loading cell.
-4. Run the notebook from top to bottom.
+**Note:** The dataset is synthetic and was created for educational and analytical purposes. It does not contain actual customer records.
 
-## Method
-1. Inspect and clean data.
-2. Explore distributions and relationships.
-3. Standardize selected numeric variables.
-4. Compare candidate K values using inertia and silhouette score.
-5. Fit K-Means and profile the resulting clusters.
-6. Visualize and export the segment assignments.
+## Methodology
+1. Load and explore the customer dataset.
+2. Prepare the data for clustering.
+3. Standardize selected customer features.
+4. Apply K-Means clustering.
+5. Compare different cluster numbers using evaluation methods.
+6. Analyze the resulting customer segments.
+7. Create visualizations to understand the segments.
 
-## Responsible interpretation
-Cluster labels are descriptive, not verified customer identities. Use real customer data only when authorized, protect personal information, and validate any marketing action with business stakeholders and experiments.
+## Results
+The analysis identified four customer segments using K-Means clustering.
+
+The project includes:
+- Customer segmentation output.
+- Segment summary.
+- Elbow method visualization.
+- Silhouette score visualization.
+- Customer segment comparison graphs.
+- Segment profile heatmap.
+
+## Project Files
+The repository contains:
+- `Customer_Segmentation.ipynb` – Python notebook containing the analysis and clustering code.
+- `customer_data.csv` – Input customer dataset.
+- `customer_segments_output.csv` – Customer records with assigned segments.
+- `segment_summary.csv` – Summary of customer segments.
+- `Project_Report.pdf` – Project documentation and findings.
+- `SUBMISSION_CHECKLIST.txt` – Submission checklist.
+- PNG files – Project visualizations.
+
+## Conclusion
+This project demonstrates how K-Means clustering can be used to identify customer groups and understand purchasing behavior. The results can help businesses develop more targeted marketing strategies and improve customer engagement.
+
+## Author
+Customer Segmentation Internship Project
